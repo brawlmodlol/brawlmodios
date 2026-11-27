@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#8b35e8" />
+  <meta name="description" content="BrawlMod iOS — where iOS sideloading starts." />
+  <title>BrawlMod iOS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="banner" aria-label="BrawlMod iOS banner">
+    <img src="images/banner.jpg" alt="BrawlMod iOS — Where Sideloading Starts" />
+    <div class="banner-overlay"></div>
+  </header>
+
+  <main class="page">
+    <section class="hero-text">
+      <span class="eyebrow">NEZUSHUB TEAM</span>
+      <h1>BrawlMod iOS</h1>
+      <p>Your hub for iOS signing tools, resources and direct installs.</p>
+    </section>
+
+    <section class="card dns-card slide-up center-text">
+      <div class="section-copy">
+        <span class="section-kicker">BRAWLMOD DNS</span>
+        <h2>Browse with your DNS profile</h2>
+        <p>Install the BrawlMod DNS configuration to use the DNS service on your iOS device. DNS filtering does not guarantee that a signing certificate will remain valid.</p>
+      </div>
+      <a href="files/dns.mobileconfig" class="pill-btn blue dns-btn" draggable="false">
+        Get DNS <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <section class="card slide-up ksign-section">
+      <button class="ksign-header" id="ksignToggle" type="button" aria-expanded="true" aria-controls="ksignContent">
+        <img src="images/ksign.png" alt="KSign logo" />
+        <span class="ksign-text">
+          <strong>KSign</strong>
+          <span>Direct Installs</span>
+        </span>
+        <span class="arrow" aria-hidden="true">⌄</span>
+      </button>
+
+      <div id="ksignContent" class="ksign-content">
+        <div id="ksignApps" class="ksign-apps" aria-live="polite">
+          <div class="empty-state">
+            <span class="empty-state-icon" aria-hidden="true">＋</span>
+            <strong>KSign downloads are coming soon</strong>
+            <p>There are no apps published yet. Check back later for KSign installation links.</p>
+            <span class="empty-count">0 APPS AVAILABLE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>BrawlMod iOS</span>
+      <span>Part of the NezusHub Team</span>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
